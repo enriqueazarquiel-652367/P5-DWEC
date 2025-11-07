@@ -1,0 +1,73 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gestor de Fichas de Mascotas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section>
+      <h1>Gestor de Fichas de Mascotas</h1>
+      <form id="petForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Nombre *</label>
+            <input id="name" name="name" type="text" required />
+            <div class="error" id="err-name" aria-live="polite"></div>
+          </div>
+          <div class="field">
+            <label for="code">Código * (3 letras + 3 números, p.ej. CAT123)</label>
+            <input id="code" name="code" type="text" required maxlength="6" />
+            <div class="error" id="err-code" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div style="margin-top:10px">
+          <label for="description">Descripción</label>
+          <textarea id="description" name="description" placeholder="Opcional"></textarea>
+        </div>
+
+        <div class="form-row" style="margin-top:10px">
+          <div class="field">
+            <label for="imageUrl">URL imagen * (.jpg, .jpeg, .png, .gif)</label>
+            <input id="imageUrl" name="imageUrl" type="url" required />
+            <div class="error" id="err-image"></div>
+          </div>
+          <div class="field">
+            <label for="birthdate">Fecha de nacimiento *</label>
+            <input id="birthdate" name="birthdate" type="date" required />
+            <div class="error" id="err-date"></div>
+          </div>
+        </div>
+
+        <div class="form-row" style="margin-top:10px">
+          <div class="field">
+            <label for="price">Precio (€) *</label>
+            <input id="price" name="price" type="number" step="0.01" required />
+            <div class="error" id="err-price"></div>
+          </div>
+          <div class="field" style="align-self:end">
+            <div class="actions">
+              <button id="submitBtn" type="submit">Agregar Mascota</button>
+              <button id="cancelEdit" type="button" class="secondary" style="display:none">Cancelar</button>
+            </div>
+          </div>
+        </div>
+      </form>
+
+      <footer>
+      </footer>
+    </section>
+
+    <section>
+      <h2 style="margin-top:0">Lista de mascotas</h2>
+      <div id="petsContainer"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

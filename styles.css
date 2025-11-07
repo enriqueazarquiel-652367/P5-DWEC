@@ -1,0 +1,107 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #fff;
+  --accent: #3b82f6;
+  --muted: #6b7280;
+  --danger: #ef4444;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #111;
+  font-family: var(--font);
+  line-height: 1.4;
+  padding: 24px;
+}
+
+h1 { margin-bottom: 16px; }
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 900px) {
+  .container { grid-template-columns: 1fr 1.2fr; }
+}
+
+form, .pet-card {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+textarea { resize: vertical; }
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #e5e7eb;
+  color: #111;
+}
+
+.pets {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.pet-image img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.pet-name { font-weight: 600; }
+.pet-desc { font-size: 0.9rem; color: #374151; }
+
+.btn-small {
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-edit { background: #f59e0b; color: #fff; }
+.btn-delete { background: var(--danger); color: #fff; }
+.btn-view { background: #10b981; color: #fff; }
+
+.empty, footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 18px;
+}
+
+/* Olvidate del css tomás que se lo he pedido al chat*/ 
